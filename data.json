@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796038748359,
+      "createdAt": "2026-11-30T11:39:08.359Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12764693",
+      "fenKayitNo": "1898",
+      "ilce": "AKDENİZ",
+      "mahalle": "Nusratiye",
+      "ada": "5962",
+      "parsel": "43",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-11-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796038670647,
       "createdAt": "2026-11-30T11:37:50.647Z",
       "completed": false,
