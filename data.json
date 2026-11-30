@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796034145026,
+      "createdAt": "2026-11-30T10:22:25.026Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12553299",
+      "fenKayitNo": "1730",
+      "ilce": "AKDENİZ",
+      "mahalle": "Nusratiye",
+      "ada": "5962",
+      "parsel": "42",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-11-27",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796034056841,
       "createdAt": "2026-11-30T10:20:56.841Z",
       "completed": false,
