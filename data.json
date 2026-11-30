@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796039844622,
+      "createdAt": "2026-11-30T11:57:24.622Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12747217",
+      "fenKayitNo": "3866",
+      "ilce": "TOROSLAR",
+      "mahalle": "Çapar",
+      "ada": "1294",
+      "parsel": "33",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-11-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796039713613,
       "createdAt": "2026-11-30T11:55:13.613Z",
       "completed": false,
