@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796033921505,
+      "createdAt": "2026-11-30T10:18:41.505Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12781875",
+      "fenKayitNo": "2579",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Kuyuluk",
+      "ada": "591",
+      "parsel": "2",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-11-27",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1796033878600,
       "createdAt": "2026-11-30T10:17:58.600Z",
       "completed": false,
