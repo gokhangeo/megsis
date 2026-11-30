@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796033878600,
+      "createdAt": "2026-11-30T10:17:58.600Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12729298",
+      "fenKayitNo": "2463",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Demirışık",
+      "ada": "154",
+      "parsel": "45",
+      "muhendis": "Tevfik YILDIZ",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-11-26",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "irtifak hakkı"
+    },
+    {
       "id": 1796033572990,
       "createdAt": "2026-11-30T10:12:52.990Z",
       "completed": false,
