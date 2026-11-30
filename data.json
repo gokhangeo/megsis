@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796034187387,
+      "createdAt": "2026-11-30T10:23:07.387Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12767729",
+      "fenKayitNo": "1903",
+      "ilce": "AKDENİZ",
+      "mahalle": "İhsaniye",
+      "ada": "745",
+      "parsel": "675",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-11-27",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "yapılı iken yapısız hale gelme"
+    },
+    {
       "id": 1796034145026,
       "createdAt": "2026-11-30T10:22:25.026Z",
       "completed": false,
