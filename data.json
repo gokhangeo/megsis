@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796034056841,
+      "createdAt": "2026-11-30T10:20:56.841Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12680537",
+      "fenKayitNo": "2840",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Çiftlik",
+      "ada": "1839",
+      "parsel": "20",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-11-27",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma"
+    },
+    {
       "id": 1796033957713,
       "createdAt": "2026-11-30T10:19:17.713Z",
       "completed": false,
