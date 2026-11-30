@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796040779709,
+      "createdAt": "2026-11-30T12:12:59.709Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12740991",
+      "fenKayitNo": "3844",
+      "ilce": "TOROSLAR",
+      "mahalle": "Arslanköy",
+      "ada": "168",
+      "parsel": "86",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-11-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796040731228,
       "createdAt": "2026-11-30T12:12:11.228Z",
       "completed": false,
