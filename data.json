@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796040731228,
+      "createdAt": "2026-11-30T12:12:11.228Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12784160",
+      "fenKayitNo": "4003",
+      "ilce": "TOROSLAR",
+      "mahalle": "Çağlarca",
+      "ada": "120",
+      "parsel": "26",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-11-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "parsel vasfına yönelik cins  değişikliği"
+    },
+    {
       "id": 1796040683947,
       "createdAt": "2026-11-30T12:11:23.947Z",
       "completed": false,
