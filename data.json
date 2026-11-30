@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796038670647,
+      "createdAt": "2026-11-30T11:37:50.647Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12753448",
+      "fenKayitNo": "1878",
+      "ilce": "AKDENİZ",
+      "mahalle": "Yaka",
+      "ada": "121",
+      "parsel": "48",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-11-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796034187387,
       "createdAt": "2026-11-30T10:23:07.387Z",
       "completed": false,
