@@ -87,7 +87,9 @@
             display: flex; align-items: center; justify-content: center;
         }
         .login-btn { background-color: #003380; color: white; }
-    </style>
+            @keyframes satirYanip { 0%,100% { background:transparent } 50% { background:#fde047 } }
+        tr.satir-yanip-son td { animation: satirYanip .8s ease-in-out 7; }
+</style>
 </head>
 <body class="main-gradient-bg min-h-screen transition-colors duration-300">
 
@@ -411,12 +413,22 @@
         isyonetimKayitlariniYukle();
 
         // İş Yönetimi uygulamasından gelen başvuru açma isteği
+        let vurguluBasvuru = null;
         function basvuruAc(no) {
             no = String(no || '').replace('#','').trim();
             const item = allData.megsis.find(x => String(x.basvuruNo).trim() === no);
             if (!item) { alert(no + ' numaralı başvuru MEGSİS kayıtlarında bulunamadı.'); return; }
+            closeModal();
             if (activeTab !== 'megsis') switchTab('megsis');
-            editItem(item.id);
+            document.getElementById('searchInput').value = '';
+            document.getElementById('filterDistrict').value = 'all';
+            document.getElementById('filterPerson').value = 'all';
+            currentStatusFilter = 'all'; showOnlyDelayed = false;
+            vurguluBasvuru = no;
+            renderTable();
+            const tr = document.querySelector(`#tableBody tr[data-basvuru="${CSS.escape(no)}"]`);
+            if (tr) tr.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            setTimeout(() => { if (vurguluBasvuru === no) { vurguluBasvuru = null; document.querySelectorAll('tr.satir-yanip-son').forEach(t => t.classList.remove('satir-yanip-son')); } }, 6000);
         }
         window.addEventListener('message', (e) => {
             if (e.origin !== location.origin) return;
@@ -608,7 +620,7 @@
             const stats = document.getElementById('statsDisplay'); if(stats) stats.innerText = `LİSTEDE ${list.length} KAYIT GÖSTERİLİYOR`;
             
             list.forEach(item => {
-                const tr = document.createElement('tr'); tr.className = `hover:bg-indigo-50/50 dark:hover:bg-indigo-900/10 transition-all shadow-sm ${item.isArchived && activeTab === 'megsis' ? 'archived-row' : ''}`;
+                const tr = document.createElement('tr'); tr.className = `hover:bg-indigo-50/50 dark:hover:bg-indigo-900/10 transition-all shadow-sm ${item.isArchived && activeTab === 'megsis' ? 'archived-row' : ''}`; tr.dataset.basvuru = String(item.basvuruNo || '').trim(); if (vurguluBasvuru && tr.dataset.basvuru === vurguluBasvuru) tr.classList.add('satir-yanip-son');
                 if (activeTab !== 'ebys') {
                     let dly = item.tescilGonderimTarihi && !item.tescilGelisTarihi && !item.iadeTarihi && !item.tapuIadeTarihi && !item.vazgecildi && Math.floor((today - new Date(item.tescilGonderimTarihi)) / 86400000) >= 7;
                     if(item.vazgecildi) tr.classList.add('cancelled-row'); if(item.completed) tr.classList.add('completed-row'); if(dly) tr.classList.add('urgent-row');
