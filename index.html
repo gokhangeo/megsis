@@ -386,7 +386,22 @@
                 enterApp();
             }
             await fetchLocationDatabase(); await fetchData(); await fetchNotes(); 
+            const bNo = new URLSearchParams(location.search).get('basvuru');
+            if (bNo) basvuruAc(bNo);
         };
+
+        // İş Yönetimi uygulamasından gelen başvuru açma isteği
+        function basvuruAc(no) {
+            no = String(no || '').replace('#','').trim();
+            const item = allData.megsis.find(x => String(x.basvuruNo).trim() === no);
+            if (!item) { alert(no + ' numaralı başvuru MEGSİS kayıtlarında bulunamadı.'); return; }
+            if (activeTab !== 'megsis') switchTab('megsis');
+            editItem(item.id);
+        }
+        window.addEventListener('message', (e) => {
+            if (e.origin !== location.origin) return;
+            if (e.data && e.data.tip === 'basvuruAc') basvuruAc(e.data.no);
+        });
 
         // Veri Çekme ve Kaydetme
         async function fetchLocationDatabase() {
