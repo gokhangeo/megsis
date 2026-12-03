@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796308152176,
+      "createdAt": "2026-12-03T14:29:12.176Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12756464",
+      "fenKayitNo": "3891",
+      "ilce": "TOROSLAR",
+      "mahalle": "Yeniköy",
+      "ada": "104",
+      "parsel": "1",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Hasan İN",
+      "tescilGonderimTarihi": "2026-11-23",
+      "tescilGelisTarihi": "2026-11-25",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "2018/3"
+    },
+    {
       "id": 1796043884455,
       "createdAt": "2026-11-30T13:04:44.455Z",
       "completed": false,
