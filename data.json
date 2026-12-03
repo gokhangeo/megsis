@@ -4626,7 +4626,7 @@
       "id": 1792578273763,
       "createdAt": "2026-10-21T10:24:33.763Z",
       "completed": false,
-      "isArchived": false,
+      "isArchived": true,
       "basvuruNo": "11993869",
       "fenKayitNo": "1899",
       "ilce": "TOROSLAR",
