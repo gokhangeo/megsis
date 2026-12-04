@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796366385981,
+      "createdAt": "2026-12-04T06:39:45.981Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12764764",
+      "fenKayitNo": "1896",
+      "ilce": "AKDENİZ",
+      "mahalle": "Puğkaracadağ",
+      "ada": "117",
+      "parsel": "34",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Hasan İN",
+      "tescilGonderimTarihi": "2026-12-01",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "kamulaştırma"
+    },
+    {
       "id": 1796366322844,
       "createdAt": "2026-12-04T06:38:42.844Z",
       "completed": false,
