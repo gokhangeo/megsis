@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796369855727,
+      "createdAt": "2026-12-04T07:37:35.727Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12774060",
+      "fenKayitNo": "3952",
+      "ilce": "TOROSLAR",
+      "mahalle": "Osmaniye",
+      "ada": "6536",
+      "parsel": "3",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-02",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796369752324,
       "createdAt": "2026-12-04T07:35:52.324Z",
       "completed": false,
