@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796366035970,
+      "createdAt": "2026-12-04T06:33:55.970Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12789686",
+      "fenKayitNo": "2594",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Demirışık",
+      "ada": "110",
+      "parsel": "6",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-04",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "hükmen tescil"
+    },
+    {
       "id": 1796308619073,
       "createdAt": "2026-12-03T14:36:59.073Z",
       "completed": false,
