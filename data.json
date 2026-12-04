@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796371452025,
+      "createdAt": "2026-12-04T08:04:12.025Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12767692",
+      "fenKayitNo": "3939",
+      "ilce": "TOROSLAR",
+      "mahalle": "Arpaçsakarlar",
+      "ada": "7273",
+      "parsel": "11",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-02",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "parsel vasfına yönelik cins  değişikliği"
+    },
+    {
       "id": 1796370034974,
       "createdAt": "2026-12-04T07:40:34.974Z",
       "completed": false,
