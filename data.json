@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796395606093,
+      "createdAt": "2026-12-04T14:46:46.093Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12569249",
+      "fenKayitNo": "2649",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Kocavilayet",
+      "ada": "10936",
+      "parsel": "9",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-01",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "yapılı iken yapısız hale gelme"
+    },
+    {
       "id": 1796395401647,
       "createdAt": "2026-12-04T14:43:21.647Z",
       "completed": false,
