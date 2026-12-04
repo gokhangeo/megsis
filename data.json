@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796395153616,
+      "createdAt": "2026-12-04T14:39:13.616Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12797876",
+      "fenKayitNo": "4018",
+      "ilce": "TOROSLAR",
+      "mahalle": "Resulköy",
+      "ada": "132",
+      "parsel": "11",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-02",
+      "tescilGelisTarihi": "2026-12-02",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1796395021187,
       "createdAt": "2026-12-04T14:37:01.187Z",
       "completed": false,
