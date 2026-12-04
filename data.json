@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796367345581,
+      "createdAt": "2026-12-04T06:55:45.581Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12775519",
+      "fenKayitNo": "3974",
+      "ilce": "TOROSLAR",
+      "mahalle": "Darısekisi",
+      "ada": "172",
+      "parsel": "3",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Engin UĞURLU",
+      "tescilGonderimTarihi": "2026-12-02",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma"
+    },
+    {
       "id": 1796367232144,
       "createdAt": "2026-12-04T06:53:52.144Z",
       "completed": false,
