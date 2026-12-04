@@ -31319,6 +31319,23 @@
   ],
   "ebys": [
     {
+      "id": 1796382107097,
+      "createdAt": "2026-12-04T11:01:47.097Z",
+      "completed": false,
+      "isArchived": false,
+      "evrakTarihi": "2026-09-30",
+      "evrakSayisi": "26846861",
+      "konu": "22/a itiraz",
+      "ilce": "TOROSLAR",
+      "mahalle": "Resulköy",
+      "ada": "111",
+      "parsel": "3",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Dudu POYRAZ",
+      "cevapTarihi": "2026-11-09",
+      "notlar": "09/11/2026-22515541 sayılı yazı ile cevap verildi"
+    },
+    {
       "id": 1796381951046,
       "createdAt": "2026-12-04T10:59:11.046Z",
       "completed": false,
