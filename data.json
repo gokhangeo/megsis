@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796369976449,
+      "createdAt": "2026-12-04T07:39:36.449Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12581045",
+      "fenKayitNo": "3464",
+      "ilce": "TOROSLAR",
+      "mahalle": "Çopurlu",
+      "ada": "25",
+      "parsel": "16",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-12-02",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796369920900,
       "createdAt": "2026-12-04T07:38:40.900Z",
       "completed": false,
