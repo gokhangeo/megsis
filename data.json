@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796395777457,
+      "createdAt": "2026-12-04T14:49:37.457Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12785846",
+      "fenKayitNo": "3048",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Menteş",
+      "ada": "8288",
+      "parsel": "5",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Şekip KORKMAZ",
+      "tescilGonderimTarihi": "2026-12-04",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "2026-12-03",
+      "tapuIadeNedeni": "13/a ilişigi yok",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1796395606093,
       "createdAt": "2026-12-04T14:46:46.093Z",
       "completed": false,
