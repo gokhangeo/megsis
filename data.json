@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796384847579,
+      "createdAt": "2026-12-04T11:47:27.579Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12735302",
+      "fenKayitNo": "3816",
+      "ilce": "TOROSLAR",
+      "mahalle": "Evcili",
+      "ada": "132",
+      "parsel": "4",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-11-26",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "2026-12-04",
+      "tapuIadeNedeni": "intikal-vergi ilişiği olmadığından",
+      "iadeTarihi": "",
+      "notlar": "kamulaştırma"
+    },
+    {
       "id": 1796384576818,
       "createdAt": "2026-12-04T11:42:56.818Z",
       "completed": false,
