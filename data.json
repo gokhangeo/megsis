@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796395021187,
+      "createdAt": "2026-12-04T14:37:01.187Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12747240",
+      "fenKayitNo": "3867",
+      "ilce": "TOROSLAR",
+      "mahalle": "Çavuşlu",
+      "ada": "11344",
+      "parsel": "9",
+      "muhendis": "Tevfik YILDIZ",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-12-04",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796394956977,
       "createdAt": "2026-12-04T14:35:56.977Z",
       "completed": false,
