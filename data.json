@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796366091700,
+      "createdAt": "2026-12-04T06:34:51.700Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12787285",
+      "fenKayitNo": "2588",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Tece",
+      "ada": "126",
+      "parsel": "3",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-01",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "yapılı iken yapısız hale gelme"
+    },
+    {
       "id": 1796366035970,
       "createdAt": "2026-12-04T06:33:55.970Z",
       "completed": false,
