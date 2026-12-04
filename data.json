@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796366866958,
+      "createdAt": "2026-12-04T06:47:46.958Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12783969",
+      "fenKayitNo": "3058",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "İnsu",
+      "ada": "190",
+      "parsel": "5",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-03",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796366796692,
       "createdAt": "2026-12-04T06:46:36.692Z",
       "completed": false,
