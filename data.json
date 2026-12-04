@@ -31439,6 +31439,23 @@
   ],
   "ebys": [
     {
+      "id": 1796385422034,
+      "createdAt": "2026-12-04T11:57:02.034Z",
+      "completed": false,
+      "isArchived": false,
+      "evrakTarihi": "2026-11-18",
+      "evrakSayisi": "27603432",
+      "konu": "22/a itiraz",
+      "ilce": "TOROSLAR",
+      "mahalle": "Darısekisi",
+      "ada": "190",
+      "parsel": "31",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Ahmet ÇELİK",
+      "cevapTarihi": "2026-11-20",
+      "notlar": "20/11/2026-22681093 tarih sayılı yazı ile"
+    },
+    {
       "id": 1796382582482,
       "createdAt": "2026-12-04T11:09:42.482Z",
       "completed": false,
