@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796369456561,
+      "createdAt": "2026-12-04T07:30:56.561Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12769968",
+      "fenKayitNo": "3947",
+      "ilce": "TOROSLAR",
+      "mahalle": "Osmaniye",
+      "ada": "4044",
+      "parsel": "2",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-03",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796369388932,
       "createdAt": "2026-12-04T07:29:48.932Z",
       "completed": false,
