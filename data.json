@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796385714114,
+      "createdAt": "2026-12-04T12:01:54.114Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12725769",
+      "fenKayitNo": "3791",
+      "ilce": "TOROSLAR",
+      "mahalle": "Çavuşlu",
+      "ada": "0",
+      "parsel": "1802",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-01",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796384847579,
       "createdAt": "2026-12-04T11:47:27.579Z",
       "completed": false,
