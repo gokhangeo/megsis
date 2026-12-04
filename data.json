@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796370034974,
+      "createdAt": "2026-12-04T07:40:34.974Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12779932",
+      "fenKayitNo": "3978",
+      "ilce": "TOROSLAR",
+      "mahalle": "Çavuşlu",
+      "ada": "10782",
+      "parsel": "11",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-02",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796369976449,
       "createdAt": "2026-12-04T07:39:36.449Z",
       "completed": false,
