@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796394771243,
+      "createdAt": "2026-12-04T14:32:51.243Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12766649",
+      "fenKayitNo": "3019",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Menteş",
+      "ada": "79",
+      "parsel": "7",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-04",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma-birleştirme -ihdas"
+    },
+    {
       "id": 1796394703897,
       "createdAt": "2026-12-04T14:31:43.897Z",
       "completed": false,
