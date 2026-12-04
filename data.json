@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796384087881,
+      "createdAt": "2026-12-04T11:34:47.881Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12070034",
+      "fenKayitNo": "1726",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Menteş",
+      "ada": "6444",
+      "parsel": "3",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-07-09",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "2026-11-25",
+      "notlar": "25/11/2026-22727915 sayılı yazı"
+    },
+    {
       "id": 1796383663331,
       "createdAt": "2026-12-04T11:27:43.331Z",
       "completed": false,
