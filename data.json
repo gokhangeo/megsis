@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796369920900,
+      "createdAt": "2026-12-04T07:38:40.900Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12779495",
+      "fenKayitNo": "3977",
+      "ilce": "TOROSLAR",
+      "mahalle": "Evcili",
+      "ada": "289",
+      "parsel": "1",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-12-02",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796369855727,
       "createdAt": "2026-12-04T07:37:35.727Z",
       "completed": false,
