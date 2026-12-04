@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796367149301,
+      "createdAt": "2026-12-04T06:52:29.301Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12721767",
+      "fenKayitNo": "3768",
+      "ilce": "TOROSLAR",
+      "mahalle": "Yalınayak",
+      "ada": "3498",
+      "parsel": "39",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-02",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796366866958,
       "createdAt": "2026-12-04T06:47:46.958Z",
       "completed": false,
