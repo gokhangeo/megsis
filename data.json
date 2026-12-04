@@ -31319,6 +31319,23 @@
   ],
   "ebys": [
     {
+      "id": 1796382221995,
+      "createdAt": "2026-12-04T11:03:41.995Z",
+      "completed": false,
+      "isArchived": false,
+      "evrakTarihi": "2026-08-05",
+      "evrakSayisi": "305622",
+      "konu": "mülkiyet raporu",
+      "ilce": "TOROSLAR",
+      "mahalle": "Arpaçsakarlar",
+      "ada": "8422",
+      "parsel": "1",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Engin UĞURLU",
+      "cevapTarihi": "2026-11-23",
+      "notlar": "23/11/2026-22694103sayılı yazı ile cevap verildi"
+    },
+    {
       "id": 1796382107097,
       "createdAt": "2026-12-04T11:01:47.097Z",
       "completed": false,
