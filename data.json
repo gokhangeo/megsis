@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796394896455,
+      "createdAt": "2026-12-04T14:34:56.455Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12802297",
+      "fenKayitNo": "4048",
+      "ilce": "TOROSLAR",
+      "mahalle": "Belenkeslik",
+      "ada": "11997",
+      "parsel": "3",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-04",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1796394835253,
       "createdAt": "2026-12-04T14:33:55.253Z",
       "completed": false,
