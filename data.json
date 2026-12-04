@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796383663331,
+      "createdAt": "2026-12-04T11:27:43.331Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12781243",
+      "fenKayitNo": "3980",
+      "ilce": "TOROSLAR",
+      "mahalle": "Arpaçsakarlar",
+      "ada": "9719",
+      "parsel": "15",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-02",
+      "tescilGelisTarihi": "2026-12-02",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1796383303119,
       "createdAt": "2026-12-04T11:21:43.119Z",
       "completed": false,
