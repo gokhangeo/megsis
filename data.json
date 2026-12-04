@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796372219574,
+      "createdAt": "2026-12-04T08:16:59.574Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12767401",
+      "fenKayitNo": "3017",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Çiftlik",
+      "ada": "1314",
+      "parsel": "1",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-04",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "yapılı iken yapısız hale gelme"
+    },
+    {
       "id": 1796372138643,
       "createdAt": "2026-12-04T08:15:38.643Z",
       "completed": false,
