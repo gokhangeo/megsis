@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796383303119,
+      "createdAt": "2026-12-04T11:21:43.119Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12354309",
+      "fenKayitNo": "2324",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Kocavilayet",
+      "ada": "5603",
+      "parsel": "14",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-12-02",
+      "tescilGelisTarihi": "2026-12-06",
+      "tapuIadeTarihi": "2026-09-25",
+      "tapuIadeNedeni": "13/a ilişigi yok",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796382914584,
       "createdAt": "2026-12-04T11:15:14.584Z",
       "completed": false,
