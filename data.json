@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796372138643,
+      "createdAt": "2026-12-04T08:15:38.643Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12581137",
+      "fenKayitNo": "3463",
+      "ilce": "TOROSLAR",
+      "mahalle": "Çopurlu",
+      "ada": "25",
+      "parsel": "17",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-02",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796371452025,
       "createdAt": "2026-12-04T08:04:12.025Z",
       "completed": false,
