@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796382914584,
+      "createdAt": "2026-12-04T11:15:14.584Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12767325",
+      "fenKayitNo": "3018",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Bahçe",
+      "ada": "324",
+      "parsel": "268",
+      "muhendis": "Volkan İZCİ",
+      "tekniker": "Engin UĞURLU",
+      "tescilGonderimTarihi": "2026-12-02",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma"
+    },
+    {
       "id": 1796372219574,
       "createdAt": "2026-12-04T08:16:59.574Z",
       "completed": false,
