@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796366630246,
+      "createdAt": "2026-12-04T06:43:50.246Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12402721",
+      "fenKayitNo": "2421",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Çiftlik",
+      "ada": "7512",
+      "parsel": "14",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-01",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "yapılı iken yapısız hale gelme"
+    },
+    {
       "id": 1796366580164,
       "createdAt": "2026-12-04T06:43:00.164Z",
       "completed": false,
