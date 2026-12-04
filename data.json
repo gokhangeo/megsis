@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796366580164,
+      "createdAt": "2026-12-04T06:43:00.164Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12771345",
+      "fenKayitNo": "3021",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Menteş",
+      "ada": "7750",
+      "parsel": "1",
+      "muhendis": "Volkan İZCİ",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-02",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma"
+    },
+    {
       "id": 1796366528914,
       "createdAt": "2026-12-04T06:42:08.914Z",
       "completed": false,
