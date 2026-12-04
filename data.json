@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796366744642,
+      "createdAt": "2026-12-04T06:45:44.642Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12671363",
+      "fenKayitNo": "2803",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Çiftlik",
+      "ada": "1999",
+      "parsel": "3",
+      "muhendis": "Volkan İZCİ",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-03",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma"
+    },
+    {
       "id": 1796366695288,
       "createdAt": "2026-12-04T06:44:55.288Z",
       "completed": false,
