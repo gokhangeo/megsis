@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796366528914,
+      "createdAt": "2026-12-04T06:42:08.914Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12768034",
+      "fenKayitNo": "3013",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Çiftlik",
+      "ada": "366",
+      "parsel": "3",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-01",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "yapılı iken yapısız hale gelme"
+    },
+    {
       "id": 1796366385981,
       "createdAt": "2026-12-04T06:39:45.981Z",
       "completed": false,
