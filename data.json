@@ -31319,6 +31319,23 @@
   ],
   "ebys": [
     {
+      "id": 1796382582482,
+      "createdAt": "2026-12-04T11:09:42.482Z",
+      "completed": false,
+      "isArchived": false,
+      "evrakTarihi": "2026-11-25",
+      "evrakSayisi": "310517",
+      "konu": "18.md imar uygulaması",
+      "ilce": "TOROSLAR",
+      "mahalle": "Gözne",
+      "ada": "0",
+      "parsel": "4624",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Nurhan ARSLAN",
+      "cevapTarihi": "2026-12-02",
+      "notlar": "02/12/2026-22809886 sayılı yazı ile iade edildi"
+    },
+    {
       "id": 1796382391895,
       "createdAt": "2026-12-04T11:06:31.895Z",
       "completed": false,
