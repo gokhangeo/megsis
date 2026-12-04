@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796366322844,
+      "createdAt": "2026-12-04T06:38:42.844Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12792543",
+      "fenKayitNo": "1925",
+      "ilce": "AKDENİZ",
+      "mahalle": "İhsaniye",
+      "ada": "1338",
+      "parsel": "5",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-03",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796366091700,
       "createdAt": "2026-12-04T06:34:51.700Z",
       "completed": false,
