@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796366695288,
+      "createdAt": "2026-12-04T06:44:55.288Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12720859",
+      "fenKayitNo": "3004",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Kocavilayet",
+      "ada": "10922",
+      "parsel": "10",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-01",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma"
+    },
+    {
       "id": 1796366630246,
       "createdAt": "2026-12-04T06:43:50.246Z",
       "completed": false,
