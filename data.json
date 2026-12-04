@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796367232144,
+      "createdAt": "2026-12-04T06:53:52.144Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12759308",
+      "fenKayitNo": "3912",
+      "ilce": "TOROSLAR",
+      "mahalle": "Osmaniye",
+      "ada": "6532",
+      "parsel": "16",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-01",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796367149301,
       "createdAt": "2026-12-04T06:52:29.301Z",
       "completed": false,
