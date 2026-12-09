@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796823511249,
+      "createdAt": "2026-12-09T13:38:31.249Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12748820",
+      "fenKayitNo": "2521",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Mezitli",
+      "ada": "911",
+      "parsel": "3",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-07",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma"
+    },
+    {
       "id": 1796823405985,
       "createdAt": "2026-12-09T13:36:45.985Z",
       "completed": false,
