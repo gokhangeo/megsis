@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796821739561,
+      "createdAt": "2026-12-09T13:08:59.561Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "11936266",
+      "fenKayitNo": "1472",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Bahçe",
+      "ada": "285",
+      "parsel": "16",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-01",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "2026-06-12",
+      "notlar": "yapılı iken yapısız hale gelme"
+    },
+    {
       "id": 1796395777457,
       "createdAt": "2026-12-04T14:49:37.457Z",
       "completed": false,
