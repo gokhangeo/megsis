@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796822997723,
+      "createdAt": "2026-12-09T13:29:57.723Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12765371",
+      "fenKayitNo": "3006",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Menteş",
+      "ada": "5350",
+      "parsel": "7",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-07",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "muhtesat terkini"
+    },
+    {
       "id": 1796822929666,
       "createdAt": "2026-12-09T13:28:49.666Z",
       "completed": false,
