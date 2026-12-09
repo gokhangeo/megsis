@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796822647213,
+      "createdAt": "2026-12-09T13:24:07.213Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12810709",
+      "fenKayitNo": "4059",
+      "ilce": "TOROSLAR",
+      "mahalle": "Kepirli",
+      "ada": "11483",
+      "parsel": "4",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-09",
+      "tescilGelisTarihi": "2026-12-09",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1796822542931,
       "createdAt": "2026-12-09T13:22:22.931Z",
       "completed": false,
