@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796822798320,
+      "createdAt": "2026-12-09T13:26:38.320Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12832228",
+      "fenKayitNo": "4134",
+      "ilce": "TOROSLAR",
+      "mahalle": "Gözne",
+      "ada": "11911",
+      "parsel": "9",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-09",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1796822698118,
       "createdAt": "2026-12-09T13:24:58.118Z",
       "completed": false,
