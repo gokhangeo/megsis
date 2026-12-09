@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796823785030,
+      "createdAt": "2026-12-09T13:43:05.030Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "11599648",
+      "fenKayitNo": "650",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Pelitkoyağı",
+      "ada": "108",
+      "parsel": "85",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-08",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "41. md"
+    },
+    {
       "id": 1796823625498,
       "createdAt": "2026-12-09T13:40:25.498Z",
       "completed": false,
