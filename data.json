@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796823625498,
+      "createdAt": "2026-12-09T13:40:25.498Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12801992",
+      "fenKayitNo": "2607",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Davultepe",
+      "ada": "12388",
+      "parsel": "12",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-08",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "birleştirme"
+    },
+    {
       "id": 1796823575161,
       "createdAt": "2026-12-09T13:39:35.161Z",
       "completed": false,
