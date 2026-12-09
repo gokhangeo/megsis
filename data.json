@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796822459146,
+      "createdAt": "2026-12-09T13:20:59.146Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12566873",
+      "fenKayitNo": "3410",
+      "ilce": "TOROSLAR",
+      "mahalle": "Bekiralanı",
+      "ada": "203",
+      "parsel": "2",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-08",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796822349920,
       "createdAt": "2026-12-09T13:19:09.920Z",
       "completed": false,
