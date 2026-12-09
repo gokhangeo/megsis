@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796823311071,
+      "createdAt": "2026-12-09T13:35:11.071Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12671368",
+      "fenKayitNo": "2802",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Menteş",
+      "ada": "0",
+      "parsel": "1076",
+      "muhendis": "Tevfik YILDIZ",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-10",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma"
+    },
+    {
       "id": 1796823208934,
       "createdAt": "2026-12-09T13:33:28.934Z",
       "completed": false,
