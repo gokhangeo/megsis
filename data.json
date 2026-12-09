@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796823847395,
+      "createdAt": "2026-12-09T13:44:07.395Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12809443",
+      "fenKayitNo": "1929",
+      "ilce": "AKDENİZ",
+      "mahalle": "Camili",
+      "ada": "135",
+      "parsel": "7",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-09",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "parsel vasfına yönelik cins  değişikliği"
+    },
+    {
       "id": 1796823785030,
       "createdAt": "2026-12-09T13:43:05.030Z",
       "completed": false,
