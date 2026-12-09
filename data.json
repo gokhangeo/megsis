@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796823208934,
+      "createdAt": "2026-12-09T13:33:28.934Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12810128",
+      "fenKayitNo": "3102",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Çiftlik",
+      "ada": "9839",
+      "parsel": "19",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-08",
+      "tescilGelisTarihi": "2026-12-09",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1796823068524,
       "createdAt": "2026-12-09T13:31:08.524Z",
       "completed": false,
