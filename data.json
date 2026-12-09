@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796822698118,
+      "createdAt": "2026-12-09T13:24:58.118Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12815591",
+      "fenKayitNo": "4111",
+      "ilce": "TOROSLAR",
+      "mahalle": "Osmaniye",
+      "ada": "4797",
+      "parsel": "13",
+      "muhendis": "Volkan İZCİ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-09",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796822647213,
       "createdAt": "2026-12-09T13:24:07.213Z",
       "completed": false,
