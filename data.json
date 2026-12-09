@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796822349920,
+      "createdAt": "2026-12-09T13:19:09.920Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12802884",
+      "fenKayitNo": "4047",
+      "ilce": "TOROSLAR",
+      "mahalle": "Yalınayak",
+      "ada": "7966",
+      "parsel": "13",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-08",
+      "tescilGelisTarihi": "2026-12-09",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1796821739561,
       "createdAt": "2026-12-09T13:08:59.561Z",
       "completed": false,
