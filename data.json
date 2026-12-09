@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796822542931,
+      "createdAt": "2026-12-09T13:22:22.931Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12785342",
+      "fenKayitNo": "4002",
+      "ilce": "TOROSLAR",
+      "mahalle": "Osmaniye",
+      "ada": "4881",
+      "parsel": "18",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-10",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796822459146,
       "createdAt": "2026-12-09T13:20:59.146Z",
       "completed": false,
