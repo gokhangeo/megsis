@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796823888250,
+      "createdAt": "2026-12-09T13:44:48.250Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12528514",
+      "fenKayitNo": "1731",
+      "ilce": "AKDENİZ",
+      "mahalle": "Iğdır",
+      "ada": "123",
+      "parsel": "6",
+      "muhendis": "Volkan İZCİ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-09",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "hükmen tescil"
+    },
+    {
       "id": 1796823847395,
       "createdAt": "2026-12-09T13:44:07.395Z",
       "completed": false,
