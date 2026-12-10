@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796887097024,
+      "createdAt": "2026-12-10T07:18:17.024Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "117455554",
+      "fenKayitNo": "1059",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Bahçe",
+      "ada": "2204",
+      "parsel": "3",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-10",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "2026-12-10",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796823888250,
       "createdAt": "2026-12-09T13:44:48.250Z",
       "completed": false,
