@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796910022916,
+      "createdAt": "2026-12-10T13:40:22.916Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12663594",
+      "fenKayitNo": "2370",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Sarılar",
+      "ada": "126",
+      "parsel": "9",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-11-23",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "2026-12-10",
+      "tapuIadeNedeni": "2022/4",
+      "iadeTarihi": "",
+      "notlar": ""
+    },
+    {
       "id": 1796909497863,
       "createdAt": "2026-12-10T13:31:37.863Z",
       "completed": false,
