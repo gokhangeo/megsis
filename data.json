@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796887239243,
+      "createdAt": "2026-12-10T07:20:39.243Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12767948",
+      "fenKayitNo": "3949",
+      "ilce": "TOROSLAR",
+      "mahalle": "Bekiralanı",
+      "ada": "162",
+      "parsel": "1",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-09",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796887097024,
       "createdAt": "2026-12-10T07:18:17.024Z",
       "completed": false,
