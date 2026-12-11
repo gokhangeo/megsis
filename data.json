@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796967634364,
+      "createdAt": "2026-12-11T05:40:34.364Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12786366",
+      "fenKayitNo": "3064",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Bahçe",
+      "ada": "3187",
+      "parsel": "18",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-10",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796967570219,
       "createdAt": "2026-12-11T05:39:30.219Z",
       "completed": false,
