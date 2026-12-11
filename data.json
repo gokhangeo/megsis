@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796967501179,
+      "createdAt": "2026-12-11T05:38:21.179Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12813851",
+      "fenKayitNo": "4070",
+      "ilce": "TOROSLAR",
+      "mahalle": "Çapar",
+      "ada": "170",
+      "parsel": "1",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-08",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796967453715,
       "createdAt": "2026-12-11T05:37:33.715Z",
       "completed": false,
