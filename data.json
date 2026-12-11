@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796967570219,
+      "createdAt": "2026-12-11T05:39:30.219Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12823640",
+      "fenKayitNo": "1957",
+      "ilce": "AKDENİZ",
+      "mahalle": "Parmakkurdu",
+      "ada": "144",
+      "parsel": "69",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-12-10",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "kamulaştırma"
+    },
+    {
       "id": 1796967501179,
       "createdAt": "2026-12-11T05:38:21.179Z",
       "completed": false,
