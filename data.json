@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796967262739,
+      "createdAt": "2026-12-11T05:34:22.739Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12816960",
+      "fenKayitNo": "4078",
+      "ilce": "TOROSLAR",
+      "mahalle": "Osmaniye",
+      "ada": "4882",
+      "parsel": "4",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-12-10",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796967199452,
       "createdAt": "2026-12-11T05:33:19.452Z",
       "completed": false,
