@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1796967453715,
+      "createdAt": "2026-12-11T05:37:33.715Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12426425",
+      "fenKayitNo": "3115",
+      "ilce": "TOROSLAR",
+      "mahalle": "Yavca",
+      "ada": "180",
+      "parsel": "6",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Engin UĞURLU",
+      "tescilGonderimTarihi": "2026-12-10",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "kamulaştırma"
+    },
+    {
       "id": 1796967387075,
       "createdAt": "2026-12-11T05:36:27.075Z",
       "completed": false,
