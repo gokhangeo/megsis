@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797234488126,
+      "createdAt": "2026-12-14T07:48:08.126Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12803362",
+      "fenKayitNo": "1939",
+      "ilce": "AKDENİZ",
+      "mahalle": "Kazanlı",
+      "ada": "10208",
+      "parsel": "1",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-11",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1796967634364,
       "createdAt": "2026-12-11T05:40:34.364Z",
       "completed": false,
