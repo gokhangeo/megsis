@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797235523213,
+      "createdAt": "2026-12-14T08:05:23.213Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12831976",
+      "fenKayitNo": "4137",
+      "ilce": "TOROSLAR",
+      "mahalle": "Belenkeslik",
+      "ada": "376",
+      "parsel": "3",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-11",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1797235479571,
       "createdAt": "2026-12-14T08:04:39.571Z",
       "completed": false,
