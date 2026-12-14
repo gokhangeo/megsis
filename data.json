@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797236708852,
+      "createdAt": "2026-12-14T08:25:08.852Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12490043",
+      "fenKayitNo": "3268",
+      "ilce": "TOROSLAR",
+      "mahalle": "Yuksekoluk",
+      "ada": "142",
+      "parsel": "14",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-11",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma"
+    },
+    {
       "id": 1797236659755,
       "createdAt": "2026-12-14T08:24:19.755Z",
       "completed": false,
