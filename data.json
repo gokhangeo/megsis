@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797235621815,
+      "createdAt": "2026-12-14T08:07:01.815Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12828971",
+      "fenKayitNo": "4116",
+      "ilce": "TOROSLAR",
+      "mahalle": "Arpaçsakarlar",
+      "ada": "11357",
+      "parsel": "2",
+      "muhendis": "Volkan İZCİ",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-11",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "muhtesat terkini"
+    },
+    {
       "id": 1797235577807,
       "createdAt": "2026-12-14T08:06:17.807Z",
       "completed": false,
