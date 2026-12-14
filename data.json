@@ -32608,6 +32608,23 @@
   ],
   "ebys": [
     {
+      "id": 1797244059398,
+      "createdAt": "2026-12-14T10:27:39.398Z",
+      "completed": false,
+      "isArchived": false,
+      "evrakTarihi": "2026-11-25",
+      "evrakSayisi": "3959",
+      "konu": "mükerrerlik",
+      "ilce": "TOROSLAR",
+      "mahalle": "Korucular",
+      "ada": "127",
+      "parsel": "3",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Müjde TÜRKMEN",
+      "cevapTarihi": "2026-11-26",
+      "notlar": "toroslar tapu md.14/12/2026 tarih ve 22964526 sayılı yazısı ile işlem tamamlanmıştır"
+    },
+    {
       "id": 1796386877434,
       "createdAt": "2026-12-04T12:21:17.434Z",
       "completed": false,
