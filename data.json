@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797234817643,
+      "createdAt": "2026-12-14T07:53:37.643Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12836097",
+      "fenKayitNo": "3173",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Bahçe",
+      "ada": "5003",
+      "parsel": "6",
+      "muhendis": "Volkan İZCİ",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-11",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1797234759677,
       "createdAt": "2026-12-14T07:52:39.677Z",
       "completed": false,
