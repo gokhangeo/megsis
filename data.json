@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797235479571,
+      "createdAt": "2026-12-14T08:04:39.571Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12839827",
+      "fenKayitNo": "4171",
+      "ilce": "TOROSLAR",
+      "mahalle": "Belenkeslik",
+      "ada": "13596",
+      "parsel": "3",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-11",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1797235437436,
       "createdAt": "2026-12-14T08:03:57.436Z",
       "completed": false,
