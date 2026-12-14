@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797236659755,
+      "createdAt": "2026-12-14T08:24:19.755Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12745201",
+      "fenKayitNo": "3858",
+      "ilce": "TOROSLAR",
+      "mahalle": "Karaisali",
+      "ada": "0",
+      "parsel": "1020",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-11",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1797235721114,
       "createdAt": "2026-12-14T08:08:41.114Z",
       "completed": false,
