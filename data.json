@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797323275915,
+      "createdAt": "2026-12-15T08:27:55.915Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12813182",
+      "fenKayitNo": "4064",
+      "ilce": "TOROSLAR",
+      "mahalle": "Gözne",
+      "ada": "13129",
+      "parsel": "18",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-14",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "hükmen tescil"
+    },
+    {
       "id": 1797323208939,
       "createdAt": "2026-12-15T08:26:48.939Z",
       "completed": false,
