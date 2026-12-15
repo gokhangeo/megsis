@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797323616739,
+      "createdAt": "2026-12-15T08:33:36.739Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12733060",
+      "fenKayitNo": "2953",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Bahçe",
+      "ada": "3195",
+      "parsel": "4",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-15",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma-birleştirme"
+    },
+    {
       "id": 1797323275915,
       "createdAt": "2026-12-15T08:27:55.915Z",
       "completed": false,
