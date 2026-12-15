@@ -395,6 +395,33 @@
         // İş Yönetimi kayıt numaraları (tıklanabilir bağlantı için)
         const ISYONETIM_URL = 'https://gokhangeo.github.io/isyonetim/';
         let isyKayitlari = new Set();
+        let isyPersonel = new Map();
+        // ---- İki uygulama arasında görevli personel karşılaştırması ----
+        // Soyadı aynı, adı kısaltılmış (H.) veya ikinci adı eksik yazılmış isimler aynı kişi sayılır
+        const pfNorm = (s) => String(s || '').replace(/\(.*?\)/g, '').toLocaleUpperCase('tr-TR').replace(/\./g, '. ').replace(/\s+/g, ' ').trim();
+        const pfAyniKisi = (a, b) => {
+            a = pfNorm(a).split(' '); b = pfNorm(b).split(' ');
+            if (!a[0] || !b[0] || a[a.length - 1] !== b[b.length - 1]) return false;
+            const [k, u] = a.length <= b.length ? [a, b] : [b, a];
+            const ui = u.slice(0, -1);
+            const tm = (t, x) => t === x || (t.endsWith('.') && x.startsWith(t.slice(0, -1))) || (x.endsWith('.') && t.startsWith(x.slice(0, -1)));
+            return k.slice(0, -1).every(t => ui.some(x => tm(t, x)));
+        };
+        // isyPersoneller: "AD SOYAD (Unvan), ..." ; megsisKayitlari: [{muhendis, tekniker}] -> farklar dizisi (boşsa uyumlu)
+        const personelFarki = (isyPersoneller, megsisKayitlari) => {
+            const m = [], t = [];
+            String(isyPersoneller || '').split(',').map(x => x.trim()).filter(Boolean).forEach(p => (/tekni/i.test(p) ? t : m).push(p));
+            let enIyi = null;
+            for (const g of megsisKayitlari) {
+                const f = [];
+                if (pfNorm(g.muhendis) && !m.some(x => pfAyniKisi(x, g.muhendis))) f.push(`Mühendis: MEGSİS'te ${g.muhendis}, İş Yönetimi'nde ${m.map(pfNorm).join(', ') || '-'}`);
+                if (pfNorm(g.tekniker) && !t.some(x => pfAyniKisi(x, g.tekniker))) f.push(`Tekniker: MEGSİS'te ${g.tekniker}, İş Yönetimi'nde ${t.map(pfNorm).join(', ') || '-'}`);
+                if (!f.length) return [];
+                if (!enIyi || f.length < enIyi.length) enIyi = f;
+            }
+            return enIyi || [];
+        };
+
         async function isyonetimKayitlariniYukle() {
             try {
                 const res = await fetch(ISYONETIM_URL + 'isyonetim.xlsx?t=' + Date.now(), { cache: 'no-store' });
@@ -402,7 +429,9 @@
                 const wb = XLSX.read(new Uint8Array(await res.arrayBuffer()), { type: 'array' });
                 const ad = wb.SheetNames.find(n => n.toLowerCase() === 'kayitlar');
                 if (!ad) return;
-                isyKayitlari = new Set(XLSX.utils.sheet_to_json(wb.Sheets[ad]).map(r => String(r['Kayıt No'] || '').trim()).filter(Boolean));
+                const satirlar = XLSX.utils.sheet_to_json(wb.Sheets[ad]);
+                isyKayitlari = new Set(satirlar.map(r => String(r['Kayıt No'] || '').trim()).filter(Boolean));
+                isyPersonel = new Map(satirlar.map(r => [String(r['Kayıt No'] || '').trim(), r.Personeller]));
                 renderTable();
             } catch (e) { console.warn('İş Yönetimi verisi okunamadı', e); }
         }
@@ -629,7 +658,7 @@
                         <td class="px-6 py-5 font-black text-slate-800 dark:text-slate-200 text-sm tracking-tight">${isyKayitlari.has(String(item.basvuruNo).trim()) ? `<a onclick="isyonetimKaydiAc('${String(item.basvuruNo).trim()}')" title="İş Yönetimi'nde kaydı göster" class="cursor-pointer underline decoration-2 decoration-indigo-400 hover:text-indigo-600">#${item.basvuruNo} <i class="fas fa-arrow-up-right-from-square text-[9px]"></i></a>` : `#${item.basvuruNo}`}<br><span class="text-[10px] text-slate-400 font-black tracking-widest uppercase">FK: ${item.fenKayitNo}</span></td>
                         <td class="px-6 py-5 font-bold text-slate-700 dark:text-slate-300 text-sm">${item.ilce}<br><span class="text-[11px] text-slate-400 font-normal italic">${item.mahalle}</span></td>
                         <td class="px-6 py-5"><span class="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-4 py-2 rounded-xl font-black text-[11px] border border-slate-200 dark:border-slate-700">${item.ada}/${item.parsel}</span></td>
-                        <td class="px-6 py-5 font-bold text-slate-600 dark:text-slate-400">M: ${item.muhendis}<br><span class="${item.tekniker ? 'text-indigo-400' : 'text-rose-400 italic'}">T: ${item.tekniker || 'Atanmadı'}</span></td>
+                        <td class="px-6 py-5 font-bold text-slate-600 dark:text-slate-400">M: ${item.muhendis}<br><span class="${item.tekniker ? 'text-indigo-400' : 'text-rose-400 italic'}">T: ${item.tekniker || 'Atanmadı'}</span>${(() => { const no = String(item.basvuruNo || '').replace('#', '').trim(); if (!isyPersonel.has(no)) return ''; const f = personelFarki(isyPersonel.get(no), [item]); return f.length ? `<br><span title="${f.join('&#10;').replace(/"/g, '&quot;')}" class="inline-block mt-1 px-2 py-0.5 rounded-lg bg-rose-100 text-rose-700 text-[10px] font-black cursor-help animate-pulse"><i class="fas fa-exclamation-triangle"></i> İş Yönetimi'nde farklı</span>` : ''; })()}</td>
                         <td class="px-6 py-5 font-bold text-slate-500 dark:text-slate-400">
                             G: ${item.tescilGonderimTarihi}${dly?' <span class="text-red-500 animate-pulse font-black text-lg">!</span>':''}${item.isArchived?' <i class="fas fa-check-double text-emerald-500"></i>':''}<br>
                             ${item.tescilGelisTarihi ? `<span class="text-emerald-600 dark:text-emerald-400 font-black uppercase text-[10px]">T: ${item.tescilGelisTarihi}</span>` : ''}
@@ -652,7 +681,7 @@
                         <td class="px-6 py-5 font-bold text-slate-500 italic max-w-[250px] truncate text-xs">${item.konu}</td>
                         <td class="px-6 py-5 font-bold text-slate-700 dark:text-slate-300 text-sm">${item.ilce}<br><span class="text-[11px] text-slate-400 font-normal italic">${item.mahalle}</span></td>
                         <td class="px-6 py-5 font-black text-indigo-500">${item.ada}/${item.parsel}</td>
-                        <td class="px-6 py-5 font-bold text-slate-600 dark:text-slate-400">M: ${item.muhendis}<br><span class="${item.tekniker?'text-indigo-400':'text-rose-400'}">T: ${item.tekniker||'-'}</span></td>
+                        <td class="px-6 py-5 font-bold text-slate-600 dark:text-slate-400">M: ${item.muhendis}<br><span class="${item.tekniker?'text-indigo-400':'text-rose-400'}">T: ${item.tekniker||'-'}</span>${(() => { const no = String(item.basvuruNo || '').replace('#', '').trim(); if (!isyPersonel.has(no)) return ''; const f = personelFarki(isyPersonel.get(no), [item]); return f.length ? `<br><span title="${f.join('&#10;').replace(/"/g, '&quot;')}" class="inline-block mt-1 px-2 py-0.5 rounded-lg bg-rose-100 text-rose-700 text-[10px] font-black cursor-help animate-pulse"><i class="fas fa-exclamation-triangle"></i> İş Yönetimi'nde farklı</span>` : ''; })()}</td>
                         <td class="px-6 py-5 font-black ${ovr?'text-red-600 animate-pulse':'text-slate-600 dark:text-slate-400'} uppercase text-[10px] tracking-widest">${item.cevapTarihi||'Bekliyor'}</td>
                         <td class="px-6 py-5 text-slate-500 italic max-w-[150px] truncate text-xs font-medium">${item.notlar||'-'}</td>
                         <td class="px-6 py-5 text-center"><div class="flex items-center justify-center gap-1"><button onclick="editItem(${item.id})" class="p-2.5 text-indigo-400"><i class="fas fa-edit"></i></button><button onclick="deleteItem('ebys', ${item.id})" class="p-2.5 text-slate-300 hover:text-red-500 transition-all"><i class="fas fa-trash-alt"></i></button></div></td>
