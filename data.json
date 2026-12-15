@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797323208939,
+      "createdAt": "2026-12-15T08:26:48.939Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12830399",
+      "fenKayitNo": "4123",
+      "ilce": "TOROSLAR",
+      "mahalle": "Osmaniye",
+      "ada": "6450",
+      "parsel": "40",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-14",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1797323161049,
       "createdAt": "2026-12-15T08:26:01.049Z",
       "completed": false,
