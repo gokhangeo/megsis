@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797323161049,
+      "createdAt": "2026-12-15T08:26:01.049Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12835096",
+      "fenKayitNo": "4154",
+      "ilce": "TOROSLAR",
+      "mahalle": "Çavuşlu",
+      "ada": "3858",
+      "parsel": "14",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-14",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1797323112785,
       "createdAt": "2026-12-15T08:25:12.785Z",
       "completed": false,
