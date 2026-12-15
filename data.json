@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797323707844,
+      "createdAt": "2026-12-15T08:35:07.844Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12805666",
+      "fenKayitNo": "2609",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Kuyuluk",
+      "ada": "658",
+      "parsel": "4",
+      "muhendis": "Tevfik YILDIZ",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-12-15",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "birleştirme-ihdas"
+    },
+    {
       "id": 1797323616739,
       "createdAt": "2026-12-15T08:33:36.739Z",
       "completed": false,
