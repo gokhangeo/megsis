@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797323112785,
+      "createdAt": "2026-12-15T08:25:12.785Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12840656",
+      "fenKayitNo": "4173",
+      "ilce": "TOROSLAR",
+      "mahalle": "Yalınayak",
+      "ada": "10178",
+      "parsel": "16",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-12-14",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma"
+    },
+    {
       "id": 1797236708852,
       "createdAt": "2026-12-14T08:25:08.852Z",
       "completed": false,
