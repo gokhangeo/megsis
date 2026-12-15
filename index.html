@@ -462,7 +462,14 @@
         window.addEventListener('message', (e) => {
             if (e.origin !== location.origin) return;
             if (e.data && e.data.tip === 'basvuruAc') basvuruAc(e.data.no);
+            // İş Yönetimi sekmesinin içinde açıldıysa güncel kayıtlar doğrudan oradan gelir (indirme/önbellek gecikmesi olmaz)
+            if (e.data && e.data.tip === 'isyKayitlari' && Array.isArray(e.data.kayitlar)) {
+                isyKayitlari = new Set(e.data.kayitlar.map(k => String(k[0] || '').trim()).filter(Boolean));
+                isyPersonel = new Map(e.data.kayitlar.map(k => [String(k[0] || '').trim(), k[1]]));
+                renderTable();
+            }
         });
+        if (window.parent !== window) window.parent.postMessage({ tip: 'isyKayitIste' }, location.origin);
 
         // Veri Çekme ve Kaydetme
         async function fetchLocationDatabase() {
