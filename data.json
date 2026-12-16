@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797400643829,
+      "createdAt": "2026-12-16T05:57:23.829Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12368723",
+      "fenKayitNo": "2353",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Menteş",
+      "ada": "50",
+      "parsel": "3",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-15",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma-birleştirme"
+    },
+    {
       "id": 1797332461041,
       "createdAt": "2026-12-15T11:01:01.041Z",
       "completed": false,
