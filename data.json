@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797410953447,
+      "createdAt": "2026-12-16T08:49:13.447Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12828669",
+      "fenKayitNo": "4115",
+      "ilce": "TOROSLAR",
+      "mahalle": "Arpaçsakarlar",
+      "ada": "11357",
+      "parsel": "12",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-16",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "muhtesat terkini"
+    },
+    {
       "id": 1797401073891,
       "createdAt": "2026-12-16T06:04:33.891Z",
       "completed": false,
