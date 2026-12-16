@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797400723389,
+      "createdAt": "2026-12-16T05:58:43.389Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12832765",
+      "fenKayitNo": "4139",
+      "ilce": "TOROSLAR",
+      "mahalle": "Çapar",
+      "ada": "543",
+      "parsel": "2",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-15",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "parsel vasfına yönelik cins  değişikliği"
+    },
+    {
       "id": 1797400643829,
       "createdAt": "2026-12-16T05:57:23.829Z",
       "completed": false,
