@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797411015235,
+      "createdAt": "2026-12-16T08:50:15.235Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12849193",
+      "fenKayitNo": "4202",
+      "ilce": "TOROSLAR",
+      "mahalle": "Osmaniye",
+      "ada": "1130",
+      "parsel": "7",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-10",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1797410953447,
       "createdAt": "2026-12-16T08:49:13.447Z",
       "completed": false,
