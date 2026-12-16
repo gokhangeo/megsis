@@ -4209,7 +4209,7 @@
       "id": 1794463502423,
       "createdAt": "2026-11-12T06:05:02.423Z",
       "completed": false,
-      "isArchived": false,
+      "isArchived": true,
       "basvuruNo": "12618806",
       "fenKayitNo": "3511",
       "ilce": "TOROSLAR",
