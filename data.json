@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797506141315,
+      "createdAt": "2026-12-17T11:15:41.315Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12778523",
+      "fenKayitNo": "3996",
+      "ilce": "TOROSLAR",
+      "mahalle": "Osmaniye",
+      "ada": "6138",
+      "parsel": "13",
+      "muhendis": "Tevfik YILDIZ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-17",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1797506095713,
       "createdAt": "2026-12-17T11:14:55.713Z",
       "completed": false,
