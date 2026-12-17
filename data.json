@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797504774532,
+      "createdAt": "2026-12-17T10:52:54.532Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12816373",
+      "fenKayitNo": "3127",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Menteş",
+      "ada": "11420",
+      "parsel": "6",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-17",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma"
+    },
+    {
       "id": 1797504709960,
       "createdAt": "2026-12-17T10:51:49.960Z",
       "completed": false,
