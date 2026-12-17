@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797504709960,
+      "createdAt": "2026-12-17T10:51:49.960Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12820776",
+      "fenKayitNo": "1945",
+      "ilce": "AKDENİZ",
+      "mahalle": "Adanalıoğlu",
+      "ada": "194",
+      "parsel": "407",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-17",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "parsel vasfına yönelik cins  değişikliği"
+    },
+    {
       "id": 1797504074541,
       "createdAt": "2026-12-17T10:41:14.541Z",
       "completed": false,
