@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797509572174,
+      "createdAt": "2026-12-17T12:12:52.174Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12843392",
+      "fenKayitNo": "4180",
+      "ilce": "TOROSLAR",
+      "mahalle": "Kepirli",
+      "ada": "315",
+      "parsel": "9",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-17",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1797509530433,
       "createdAt": "2026-12-17T12:12:10.433Z",
       "completed": false,
