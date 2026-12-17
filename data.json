@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797512998616,
+      "createdAt": "2026-12-17T13:09:58.616Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12864257",
+      "fenKayitNo": "4241",
+      "ilce": "TOROSLAR",
+      "mahalle": "Çavuşlu",
+      "ada": "0",
+      "parsel": "3501",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-17",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1797512947728,
       "createdAt": "2026-12-17T13:09:07.728Z",
       "completed": false,
