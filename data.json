@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797504074541,
+      "createdAt": "2026-12-17T10:41:14.541Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12766250",
+      "fenKayitNo": "2565",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Mezitli",
+      "ada": "478",
+      "parsel": "3",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-17",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma"
+    },
+    {
       "id": 1797411015235,
       "createdAt": "2026-12-16T08:50:15.235Z",
       "completed": false,
