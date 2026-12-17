@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797509530433,
+      "createdAt": "2026-12-17T12:12:10.433Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12724386",
+      "fenKayitNo": "2934",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Bahçe",
+      "ada": "7202",
+      "parsel": "18",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-17",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1797509370029,
       "createdAt": "2026-12-17T12:09:30.029Z",
       "completed": false,
