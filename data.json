@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797512947728,
+      "createdAt": "2026-12-17T13:09:07.728Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12842344",
+      "fenKayitNo": "4179",
+      "ilce": "TOROSLAR",
+      "mahalle": "Arpaçsakarlar",
+      "ada": "5843",
+      "parsel": "5",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-17",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "yapılı iken yapısız hale gelme"
+    },
+    {
       "id": 1797509572174,
       "createdAt": "2026-12-17T12:12:52.174Z",
       "completed": false,
