@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797505930085,
+      "createdAt": "2026-12-17T11:12:10.085Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12860247",
+      "fenKayitNo": "4228",
+      "ilce": "TOROSLAR",
+      "mahalle": "Osmaniye",
+      "ada": "7031",
+      "parsel": "28",
+      "muhendis": "Volkan İZCİ",
+      "tekniker": "Şekip KORKMAZ",
+      "tescilGonderimTarihi": "2026-12-16",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma"
+    },
+    {
       "id": 1797504862497,
       "createdAt": "2026-12-17T10:54:22.497Z",
       "completed": false,
