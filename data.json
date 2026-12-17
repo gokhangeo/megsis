@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797506095713,
+      "createdAt": "2026-12-17T11:14:55.713Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12855880",
+      "fenKayitNo": "4220",
+      "ilce": "TOROSLAR",
+      "mahalle": "Karaisali",
+      "ada": "7378",
+      "parsel": "11",
+      "muhendis": "Volkan İZCİ",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-17",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1797506046305,
       "createdAt": "2026-12-17T11:14:06.305Z",
       "completed": false,
