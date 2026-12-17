@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797504862497,
+      "createdAt": "2026-12-17T10:54:22.497Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "11592426",
+      "fenKayitNo": "734",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Turunçlu",
+      "ada": "152",
+      "parsel": "1",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-17",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "41. md"
+    },
+    {
       "id": 1797504774532,
       "createdAt": "2026-12-17T10:52:54.532Z",
       "completed": false,
