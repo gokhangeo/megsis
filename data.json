@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797854456316,
+      "createdAt": "2026-12-21T12:00:56.316Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12870208",
+      "fenKayitNo": "4261",
+      "ilce": "TOROSLAR",
+      "mahalle": "Arpaçsakarlar",
+      "ada": "8500",
+      "parsel": "2",
+      "muhendis": "Tevfik YILDIZ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-21",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1797854409201,
       "createdAt": "2026-12-21T12:00:09.201Z",
       "completed": false,
