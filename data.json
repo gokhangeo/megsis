@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797854409201,
+      "createdAt": "2026-12-21T12:00:09.201Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12870429",
+      "fenKayitNo": "4260",
+      "ilce": "TOROSLAR",
+      "mahalle": "Gözne",
+      "ada": "14269",
+      "parsel": "4",
+      "muhendis": "Tevfik YILDIZ",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-12-18",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1797854368770,
       "createdAt": "2026-12-21T11:59:28.770Z",
       "completed": false,
