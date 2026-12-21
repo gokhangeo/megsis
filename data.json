@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797854043013,
+      "createdAt": "2026-12-21T11:54:03.013Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12826011",
+      "fenKayitNo": "4093",
+      "ilce": "TOROSLAR",
+      "mahalle": "Yalınayak",
+      "ada": "4487",
+      "parsel": "20",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-12-18",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1797853999825,
       "createdAt": "2026-12-21T11:53:19.825Z",
       "completed": false,
