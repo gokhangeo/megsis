@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797854157803,
+      "createdAt": "2026-12-21T11:55:57.803Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12428128",
+      "fenKayitNo": "3339",
+      "ilce": "TOROSLAR",
+      "mahalle": "Kayrakkeşlik",
+      "ada": "150",
+      "parsel": "16",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-18",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1797854098031,
       "createdAt": "2026-12-21T11:54:58.031Z",
       "completed": false,
