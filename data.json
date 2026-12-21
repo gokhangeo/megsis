@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797854499214,
+      "createdAt": "2026-12-21T12:01:39.214Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12868620",
+      "fenKayitNo": "4262",
+      "ilce": "TOROSLAR",
+      "mahalle": "Yalınayak",
+      "ada": "11714",
+      "parsel": "24",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-12-18",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "parsel vasfına yönelik cins  değişikliği"
+    },
+    {
       "id": 1797854456316,
       "createdAt": "2026-12-21T12:00:56.316Z",
       "completed": false,
