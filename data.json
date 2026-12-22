@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797926548404,
+      "createdAt": "2026-12-22T08:02:28.404Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12854182",
+      "fenKayitNo": "2014",
+      "ilce": "AKDENİZ",
+      "mahalle": "Kürkçü",
+      "ada": "135",
+      "parsel": "23",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-22",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "parsel vasfına yönelik cins  değişikliği"
+    },
+    {
       "id": 1797926506105,
       "createdAt": "2026-12-22T08:01:46.105Z",
       "completed": false,
