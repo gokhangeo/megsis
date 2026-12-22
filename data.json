@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797926506105,
+      "createdAt": "2026-12-22T08:01:46.105Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12760745",
+      "fenKayitNo": "3911",
+      "ilce": "TOROSLAR",
+      "mahalle": "Kurudere",
+      "ada": "118",
+      "parsel": "19",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-22",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "kamulaştırma"
+    },
+    {
       "id": 1797926177900,
       "createdAt": "2026-12-22T07:56:17.900Z",
       "completed": false,
