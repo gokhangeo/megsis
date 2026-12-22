@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797926597695,
+      "createdAt": "2026-12-22T08:03:17.695Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12874855",
+      "fenKayitNo": "4276",
+      "ilce": "TOROSLAR",
+      "mahalle": "Arpaçsakarlar",
+      "ada": "6582",
+      "parsel": "14",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-22",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "parsel vasfına yönelik cins  değişikliği"
+    },
+    {
       "id": 1797926548404,
       "createdAt": "2026-12-22T08:02:28.404Z",
       "completed": false,
