@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797926095479,
+      "createdAt": "2026-12-22T07:54:55.479Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12853907",
+      "fenKayitNo": "3188",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Kocavilayet",
+      "ada": "4749",
+      "parsel": "13",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-22",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1797926049583,
       "createdAt": "2026-12-22T07:54:09.583Z",
       "completed": false,
