@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797925707217,
+      "createdAt": "2026-12-22T07:48:27.217Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12876635",
+      "fenKayitNo": "2710",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Demirışık",
+      "ada": "227",
+      "parsel": "5",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-18",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "hükmen tescil"
+    },
+    {
       "id": 1797925097374,
       "createdAt": "2026-12-22T07:38:17.374Z",
       "completed": false,
