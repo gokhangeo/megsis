@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797926049583,
+      "createdAt": "2026-12-22T07:54:09.583Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12871199",
+      "fenKayitNo": "3220",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Çiftlik",
+      "ada": "366",
+      "parsel": "3",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-18",
+      "tescilGelisTarihi": "2026-12-21",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1797925707217,
       "createdAt": "2026-12-22T07:48:27.217Z",
       "completed": false,
