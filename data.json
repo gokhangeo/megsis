@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797924546313,
+      "createdAt": "2026-12-22T07:29:06.313Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12843956",
+      "fenKayitNo": "1994",
+      "ilce": "AKDENİZ",
+      "mahalle": "Karaduvar",
+      "ada": "138",
+      "parsel": "23",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-18",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "irtifak hakkı"
+    },
+    {
       "id": 1797924489940,
       "createdAt": "2026-12-22T07:28:09.940Z",
       "completed": false,
