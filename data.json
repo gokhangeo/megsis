@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797924444439,
+      "createdAt": "2026-12-22T07:27:24.439Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12883393",
+      "fenKayitNo": "2042",
+      "ilce": "AKDENİZ",
+      "mahalle": "Esenli",
+      "ada": "118",
+      "parsel": "72",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-21",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "parsel vasfına yönelik cins  değişikliği"
+    },
+    {
       "id": 1797924403137,
       "createdAt": "2026-12-22T07:26:43.137Z",
       "completed": false,
