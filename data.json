@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797926177900,
+      "createdAt": "2026-12-22T07:56:17.900Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12519835",
+      "fenKayitNo": "2591",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Bahçe",
+      "ada": "3187",
+      "parsel": "15",
+      "muhendis": "Volkan İZCİ",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-18",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1797926139826,
       "createdAt": "2026-12-22T07:55:39.826Z",
       "completed": false,
