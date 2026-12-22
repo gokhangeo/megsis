@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1797925097374,
+      "createdAt": "2026-12-22T07:38:17.374Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12818538",
+      "fenKayitNo": "1943",
+      "ilce": "AKDENİZ",
+      "mahalle": "Kazanlı",
+      "ada": "398",
+      "parsel": "76",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-18",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "parsel vasfına yönelik cins  değişikliği"
+    },
+    {
       "id": 1797924546313,
       "createdAt": "2026-12-22T07:29:06.313Z",
       "completed": false,
