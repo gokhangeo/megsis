@@ -2699,8 +2699,8 @@
       "tekniker": "Müjde TÜRKMEN",
       "tescilGonderimTarihi": "2026-12-01",
       "tescilGelisTarihi": "",
-      "tapuIadeTarihi": "",
-      "tapuIadeNedeni": "",
+      "tapuIadeTarihi": "2026-12-01",
+      "tapuIadeNedeni": "taksim listesi eksik",
       "iadeTarihi": "",
       "notlar": "ayırma"
     },
