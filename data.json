@@ -7052,7 +7052,7 @@
       "id": 1792751850921,
       "createdAt": "2026-10-23T10:37:30.921Z",
       "completed": false,
-      "isArchived": false,
+      "isArchived": true,
       "basvuruNo": "12419688",
       "fenKayitNo": "3112",
       "ilce": "TOROSLAR",
