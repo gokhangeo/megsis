@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798107974709,
+      "createdAt": "2026-12-24T10:26:14.709Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12893608",
+      "fenKayitNo": "2761",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Davultepe",
+      "ada": "375",
+      "parsel": "5",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-23",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1798107900537,
       "createdAt": "2026-12-24T10:25:00.537Z",
       "completed": false,
