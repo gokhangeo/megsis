@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798105588733,
+      "createdAt": "2026-12-24T09:46:28.733Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12885076",
+      "fenKayitNo": "4357",
+      "ilce": "TOROSLAR",
+      "mahalle": "Gözne",
+      "ada": "14248",
+      "parsel": "1",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-24",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "hükmen tescil"
+    },
+    {
       "id": 1798105536002,
       "createdAt": "2026-12-24T09:45:36.002Z",
       "completed": false,
