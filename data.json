@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798105714415,
+      "createdAt": "2026-12-24T09:48:34.415Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12818568",
+      "fenKayitNo": "4083",
+      "ilce": "TOROSLAR",
+      "mahalle": "Osmaniye",
+      "ada": "6138",
+      "parsel": "7",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-22",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798105654478,
       "createdAt": "2026-12-24T09:47:34.478Z",
       "completed": false,
