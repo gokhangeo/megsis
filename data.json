@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798105966191,
+      "createdAt": "2026-12-24T09:52:46.191Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12883398",
+      "fenKayitNo": "2040",
+      "ilce": "AKDENİZ",
+      "mahalle": "Esenli",
+      "ada": "118",
+      "parsel": "102",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-23",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "parsel vasfına yönelik cins  değişikliği"
+    },
+    {
       "id": 1798105869816,
       "createdAt": "2026-12-24T09:51:09.817Z",
       "completed": false,
