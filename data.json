@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798106321466,
+      "createdAt": "2026-12-24T09:58:41.466Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12848580",
+      "fenKayitNo": "3189",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Çiftlik",
+      "ada": "9",
+      "parsel": "44",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-21",
+      "tescilGelisTarihi": "2026-12-21",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1798106241544,
       "createdAt": "2026-12-24T09:57:21.544Z",
       "completed": false,
