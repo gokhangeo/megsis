@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798105471831,
+      "createdAt": "2026-12-24T09:44:31.831Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12808846",
+      "fenKayitNo": "4056",
+      "ilce": "TOROSLAR",
+      "mahalle": "Osmaniye",
+      "ada": "4886",
+      "parsel": "2",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Engin UĞURLU",
+      "tescilGonderimTarihi": "2026-12-24",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma"
+    },
+    {
       "id": 1798105409111,
       "createdAt": "2026-12-24T09:43:29.111Z",
       "completed": false,
