@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798107900537,
+      "createdAt": "2026-12-24T10:25:00.537Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12827439",
+      "fenKayitNo": "3133",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Menteş",
+      "ada": "1779",
+      "parsel": "5",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-24",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "yapılı iken yapısız hale gelme"
+    },
+    {
       "id": 1798107838520,
       "createdAt": "2026-12-24T10:23:58.520Z",
       "completed": false,
