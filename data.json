@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798108254874,
+      "createdAt": "2026-12-24T10:30:54.874Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12481175",
+      "fenKayitNo": "2218",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Kuyuluk",
+      "ada": "240",
+      "parsel": "21",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-12-22",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798108140279,
       "createdAt": "2026-12-24T10:29:00.279Z",
       "completed": false,
