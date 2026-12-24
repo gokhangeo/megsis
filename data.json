@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798105654478,
+      "createdAt": "2026-12-24T09:47:34.478Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12880548",
+      "fenKayitNo": "4326",
+      "ilce": "TOROSLAR",
+      "mahalle": "Çapar",
+      "ada": "133",
+      "parsel": "8",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-23",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798105588733,
       "createdAt": "2026-12-24T09:46:28.733Z",
       "completed": false,
