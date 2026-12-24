@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798107838520,
+      "createdAt": "2026-12-24T10:23:58.520Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12849235",
+      "fenKayitNo": "3183",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Menteş",
+      "ada": "11807",
+      "parsel": "5",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-12-23",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798106321466,
       "createdAt": "2026-12-24T09:58:41.466Z",
       "completed": false,
