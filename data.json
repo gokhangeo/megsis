@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798106136361,
+      "createdAt": "2026-12-24T09:55:36.361Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12753735",
+      "fenKayitNo": "1877",
+      "ilce": "AKDENİZ",
+      "mahalle": "Nusratiye",
+      "ada": "8143",
+      "parsel": "13",
+      "muhendis": "Tevfik YILDIZ",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-22",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798106086645,
       "createdAt": "2026-12-24T09:54:46.645Z",
       "completed": false,
