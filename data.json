@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798105536002,
+      "createdAt": "2026-12-24T09:45:36.002Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12796453",
+      "fenKayitNo": "4037",
+      "ilce": "TOROSLAR",
+      "mahalle": "Çavuşlu",
+      "ada": "9347",
+      "parsel": "12",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-12-23",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798105471831,
       "createdAt": "2026-12-24T09:44:31.831Z",
       "completed": false,
