@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798108036815,
+      "createdAt": "2026-12-24T10:27:16.815Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12893546",
+      "fenKayitNo": "2760",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Mezitli",
+      "ada": "12937",
+      "parsel": "1",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-24",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1798107974709,
       "createdAt": "2026-12-24T10:26:14.709Z",
       "completed": false,
