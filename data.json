@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798105869816,
+      "createdAt": "2026-12-24T09:51:09.817Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12883397",
+      "fenKayitNo": "2041",
+      "ilce": "AKDENİZ",
+      "mahalle": "Esenli",
+      "ada": "118",
+      "parsel": "101",
+      "muhendis": "Volkan İZCİ",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-21",
+      "tescilGelisTarihi": "2026-12-22",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "parsel vasfına yönelik cins  değişikliği"
+    },
+    {
       "id": 1798105714415,
       "createdAt": "2026-12-24T09:48:34.415Z",
       "completed": false,
