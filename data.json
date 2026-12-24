@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798106241544,
+      "createdAt": "2026-12-24T09:57:21.544Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12869909",
+      "fenKayitNo": "3218",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Menteş",
+      "ada": "4599",
+      "parsel": "3",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-12-23",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798106195116,
       "createdAt": "2026-12-24T09:56:35.116Z",
       "completed": false,
