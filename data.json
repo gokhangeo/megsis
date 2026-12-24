@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798106038568,
+      "createdAt": "2026-12-24T09:53:58.568Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12821377",
+      "fenKayitNo": "1956",
+      "ilce": "AKDENİZ",
+      "mahalle": "Kürkçü",
+      "ada": "143",
+      "parsel": "99",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-24",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "birleştirme"
+    },
+    {
       "id": 1798105966191,
       "createdAt": "2026-12-24T09:52:46.191Z",
       "completed": false,
