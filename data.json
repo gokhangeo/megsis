@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798106086645,
+      "createdAt": "2026-12-24T09:54:46.645Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12815765",
+      "fenKayitNo": "1955",
+      "ilce": "AKDENİZ",
+      "mahalle": "Nusratiye",
+      "ada": "9704",
+      "parsel": "4",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-12-24",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798106038568,
       "createdAt": "2026-12-24T09:53:58.568Z",
       "completed": false,
