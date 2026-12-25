@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798203188504,
+      "createdAt": "2026-12-25T12:53:08.504Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12884785",
+      "fenKayitNo": "4360",
+      "ilce": "TOROSLAR",
+      "mahalle": "Çapar",
+      "ada": "482",
+      "parsel": "1",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-24",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "hükmen tescil"
+    },
+    {
       "id": 1798202916586,
       "createdAt": "2026-12-25T12:48:36.586Z",
       "completed": false,
