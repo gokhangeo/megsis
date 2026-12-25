@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798203850242,
+      "createdAt": "2026-12-25T13:04:10.242Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12840051",
+      "fenKayitNo": "3166",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Menteş",
+      "ada": "2691",
+      "parsel": "1",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-12-25",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma"
+    },
+    {
       "id": 1798203803199,
       "createdAt": "2026-12-25T13:03:23.199Z",
       "completed": false,
