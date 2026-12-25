@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798200761553,
+      "createdAt": "2026-12-25T12:12:41.553Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12913657",
+      "fenKayitNo": "2786",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Bozön",
+      "ada": "13805",
+      "parsel": "4",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-25",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "parsel vasfına yönelik cins  değişikliği"
+    },
+    {
       "id": 1798181784438,
       "createdAt": "2026-12-25T06:56:24.438Z",
       "completed": false,
