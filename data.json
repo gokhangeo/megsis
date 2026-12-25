@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798204468297,
+      "createdAt": "2026-12-25T13:14:28.297Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12720240",
+      "fenKayitNo": "2919",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Kocavilayet",
+      "ada": "5193",
+      "parsel": "7",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-12-25",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798203850242,
       "createdAt": "2026-12-25T13:04:10.242Z",
       "completed": false,
