@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798181512281,
+      "createdAt": "2026-12-25T06:51:52.281Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12870944",
+      "fenKayitNo": "4287",
+      "ilce": "TOROSLAR",
+      "mahalle": "Yalınayak",
+      "ada": "3478",
+      "parsel": "23",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-24",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798181469016,
       "createdAt": "2026-12-25T06:51:09.016Z",
       "completed": false,
