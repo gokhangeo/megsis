@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798204594925,
+      "createdAt": "2026-12-25T13:16:34.925Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12891082",
+      "fenKayitNo": "4330",
+      "ilce": "TOROSLAR",
+      "mahalle": "Osmaniye",
+      "ada": "4346",
+      "parsel": "3",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-25",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798204468297,
       "createdAt": "2026-12-25T13:14:28.297Z",
       "completed": false,
