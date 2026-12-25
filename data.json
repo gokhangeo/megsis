@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798202541013,
+      "createdAt": "2026-12-25T12:42:21.013Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12855897",
+      "fenKayitNo": "2019",
+      "ilce": "AKDENİZ",
+      "mahalle": "Evci",
+      "ada": "121",
+      "parsel": "1",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-12-25",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "birleştirme"
+    },
+    {
       "id": 1798202496609,
       "createdAt": "2026-12-25T12:41:36.609Z",
       "completed": false,
