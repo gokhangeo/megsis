@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798181302290,
+      "createdAt": "2026-12-25T06:48:22.290Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12848771",
+      "fenKayitNo": "2676",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Mezitli",
+      "ada": "411",
+      "parsel": "10",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-23",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798177853382,
       "createdAt": "2026-12-25T05:50:53.382Z",
       "completed": false,
