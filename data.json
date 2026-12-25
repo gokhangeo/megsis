@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798202496609,
+      "createdAt": "2026-12-25T12:41:36.609Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12871134",
+      "fenKayitNo": "2038",
+      "ilce": "AKDENİZ",
+      "mahalle": "Nusratiye",
+      "ada": "6031",
+      "parsel": "14",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Seval ÇELİK",
+      "tescilGonderimTarihi": "2026-12-24",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798201965249,
       "createdAt": "2026-12-25T12:32:45.249Z",
       "completed": false,
