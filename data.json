@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798202916586,
+      "createdAt": "2026-12-25T12:48:36.586Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12871335",
+      "fenKayitNo": "4286",
+      "ilce": "TOROSLAR",
+      "mahalle": "Yalınayak",
+      "ada": "5675",
+      "parsel": "7",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Nurhan ARSLAN",
+      "tescilGonderimTarihi": "2026-12-25",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798202876124,
       "createdAt": "2026-12-25T12:47:56.124Z",
       "completed": false,
