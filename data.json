@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798181700586,
+      "createdAt": "2026-12-25T06:55:00.586Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12884809",
+      "fenKayitNo": "3238",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Bahçe",
+      "ada": "8011",
+      "parsel": "17",
+      "muhendis": "Burak AKBAŞ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-25",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798181647481,
       "createdAt": "2026-12-25T06:54:07.481Z",
       "completed": false,
