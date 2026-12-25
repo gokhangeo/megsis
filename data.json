@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798203803199,
+      "createdAt": "2026-12-25T13:03:23.199Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12876703",
+      "fenKayitNo": "3230",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Çiftlik",
+      "ada": "1912",
+      "parsel": "1",
+      "muhendis": "Volkan İZCİ",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-25",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798203400536,
       "createdAt": "2026-12-25T12:56:40.536Z",
       "completed": false,
