@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798181469016,
+      "createdAt": "2026-12-25T06:51:09.016Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12884721",
+      "fenKayitNo": "4361",
+      "ilce": "TOROSLAR",
+      "mahalle": "Darısekisi",
+      "ada": "0",
+      "parsel": "830",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-24",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "hükmen tescil"
+    },
+    {
       "id": 1798181302290,
       "createdAt": "2026-12-25T06:48:22.290Z",
       "completed": false,
