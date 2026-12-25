@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798181571810,
+      "createdAt": "2026-12-25T06:52:51.810Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12824048",
+      "fenKayitNo": "4095",
+      "ilce": "TOROSLAR",
+      "mahalle": "Gözne",
+      "ada": "172",
+      "parsel": "7",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-25",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798181512281,
       "createdAt": "2026-12-25T06:51:52.281Z",
       "completed": false,
