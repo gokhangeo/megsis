@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798203236134,
+      "createdAt": "2026-12-25T12:53:56.134Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12885392",
+      "fenKayitNo": "4355",
+      "ilce": "TOROSLAR",
+      "mahalle": "Darısekisi",
+      "ada": "167",
+      "parsel": "8",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-25",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "hükmen tescil"
+    },
+    {
       "id": 1798203188504,
       "createdAt": "2026-12-25T12:53:08.504Z",
       "completed": false,
