@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798201810840,
+      "createdAt": "2026-12-25T12:30:10.840Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12863628",
+      "fenKayitNo": "2687",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Tece",
+      "ada": "12895",
+      "parsel": "1",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-25",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "birleştirme"
+    },
+    {
       "id": 1798200761553,
       "createdAt": "2026-12-25T12:12:41.553Z",
       "completed": false,
