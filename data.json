@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798181647481,
+      "createdAt": "2026-12-25T06:54:07.481Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12231867",
+      "fenKayitNo": "1273",
+      "ilce": "AKDENİZ",
+      "mahalle": "Nusratiye",
+      "ada": "5975",
+      "parsel": "27",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-24",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798181571810,
       "createdAt": "2026-12-25T06:52:51.810Z",
       "completed": false,
