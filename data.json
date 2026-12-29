@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798547197195,
+      "createdAt": "2026-12-29T12:26:37.195Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12826800",
+      "fenKayitNo": "1961",
+      "ilce": "AKDENİZ",
+      "mahalle": "Evci",
+      "ada": "120",
+      "parsel": "1",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-28",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "birleştirme"
+    },
+    {
       "id": 1798547148720,
       "createdAt": "2026-12-29T12:25:48.720Z",
       "completed": false,
