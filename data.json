@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798540810535,
+      "createdAt": "2026-12-29T10:40:10.535Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12886364",
+      "fenKayitNo": "2744",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Davultepe",
+      "ada": "14366",
+      "parsel": "2",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Engin UĞURLU",
+      "tescilGonderimTarihi": "2026-12-28",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma"
+    },
+    {
       "id": 1798204594925,
       "createdAt": "2026-12-25T13:16:34.925Z",
       "completed": false,
