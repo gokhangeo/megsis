@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798547148720,
+      "createdAt": "2026-12-29T12:25:48.720Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12910723",
+      "fenKayitNo": "2077",
+      "ilce": "AKDENİZ",
+      "mahalle": "Evci",
+      "ada": "169",
+      "parsel": "3",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-28",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1798547044919,
       "createdAt": "2026-12-29T12:24:04.919Z",
       "completed": false,
