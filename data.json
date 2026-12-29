@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798541633567,
+      "createdAt": "2026-12-29T10:53:53.567Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12931316",
+      "fenKayitNo": "2820",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Bozön",
+      "ada": "13801",
+      "parsel": "2",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-29",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "parsel vasfına yönelik cins  değişikliği"
+    },
+    {
       "id": 1798540902488,
       "createdAt": "2026-12-29T10:41:42.488Z",
       "completed": false,
