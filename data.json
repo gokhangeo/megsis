@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798540854727,
+      "createdAt": "2026-12-29T10:40:54.727Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12919725",
+      "fenKayitNo": "2801",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Mezitli",
+      "ada": "375",
+      "parsel": "6",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-29",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "yapılı iken yapısız hale gelme"
+    },
+    {
       "id": 1798540810535,
       "createdAt": "2026-12-29T10:40:10.535Z",
       "completed": false,
