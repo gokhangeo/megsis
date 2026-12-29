@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798540902488,
+      "createdAt": "2026-12-29T10:41:42.488Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12876740",
+      "fenKayitNo": "2711",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Kocayer",
+      "ada": "110",
+      "parsel": "12",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-29",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "hükmen tescil"
+    },
+    {
       "id": 1798540854727,
       "createdAt": "2026-12-29T10:40:54.727Z",
       "completed": false,
