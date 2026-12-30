@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798620001838,
+      "createdAt": "2026-12-30T08:40:01.838Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12941176",
+      "fenKayitNo": "3302",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Bahçe",
+      "ada": "9128",
+      "parsel": "1",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1798619932724,
       "createdAt": "2026-12-30T08:38:52.724Z",
       "completed": false,
