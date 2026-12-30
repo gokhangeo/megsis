@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798637422044,
+      "createdAt": "2026-12-30T13:30:22.044Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12939612",
+      "fenKayitNo": "3298",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Kocavilayet",
+      "ada": "9376",
+      "parsel": "2",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1798637370392,
       "createdAt": "2026-12-30T13:29:30.392Z",
       "completed": false,
