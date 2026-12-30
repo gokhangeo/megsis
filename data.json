@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798620062306,
+      "createdAt": "2026-12-30T08:41:02.306Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12680168",
+      "fenKayitNo": "2820",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Çiftlik",
+      "ada": "13078",
+      "parsel": "2",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Engin UĞURLU",
+      "tescilGonderimTarihi": "2026-12-29",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma"
+    },
+    {
       "id": 1798620001838,
       "createdAt": "2026-12-30T08:40:01.838Z",
       "completed": false,
