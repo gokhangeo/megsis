@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798619932724,
+      "createdAt": "2026-12-30T08:38:52.724Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12893737",
+      "fenKayitNo": "3247",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Bahçe",
+      "ada": "2246",
+      "parsel": "9",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-29",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma"
+    },
+    {
       "id": 1798619883161,
       "createdAt": "2026-12-30T08:38:03.161Z",
       "completed": false,
