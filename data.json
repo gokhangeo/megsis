@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798617142509,
+      "createdAt": "2026-12-30T07:52:22.509Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12911463",
+      "fenKayitNo": "4379",
+      "ilce": "TOROSLAR",
+      "mahalle": "Kepirli",
+      "ada": "439",
+      "parsel": "1",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "parsel vasfına yönelik cins  değişikliği"
+    },
+    {
       "id": 1798547623922,
       "createdAt": "2026-12-29T12:33:43.922Z",
       "completed": false,
