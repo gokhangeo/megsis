@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798619883161,
+      "createdAt": "2026-12-30T08:38:03.161Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12933119",
+      "fenKayitNo": "3290",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Çiftlik",
+      "ada": "9",
+      "parsel": "36",
+      "muhendis": "Volkan İZCİ",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798619823694,
       "createdAt": "2026-12-30T08:37:03.694Z",
       "completed": false,
