@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798617436558,
+      "createdAt": "2026-12-30T07:57:16.558Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12895437",
+      "fenKayitNo": "4342",
+      "ilce": "TOROSLAR",
+      "mahalle": "Çavuşlu",
+      "ada": "0",
+      "parsel": "2894",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798617387705,
       "createdAt": "2026-12-30T07:56:27.705Z",
       "completed": false,
