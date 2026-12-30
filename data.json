@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798637272076,
+      "createdAt": "2026-12-30T13:27:52.076Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12931434",
+      "fenKayitNo": "4469",
+      "ilce": "TOROSLAR",
+      "mahalle": "Çavuşlu",
+      "ada": "0",
+      "parsel": "3528",
+      "muhendis": "Volkan İZCİ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798637232225,
       "createdAt": "2026-12-30T13:27:12.225Z",
       "completed": false,
