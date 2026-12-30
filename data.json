@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798617704236,
+      "createdAt": "2026-12-30T08:01:44.236Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12910638",
+      "fenKayitNo": "4415",
+      "ilce": "TOROSLAR",
+      "mahalle": "Aladağ",
+      "ada": "141",
+      "parsel": "13",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-29",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798617652408,
       "createdAt": "2026-12-30T08:00:52.408Z",
       "completed": false,
