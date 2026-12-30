@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798617387705,
+      "createdAt": "2026-12-30T07:56:27.705Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12919258",
+      "fenKayitNo": "4409",
+      "ilce": "TOROSLAR",
+      "mahalle": "Arpaçsakarlar",
+      "ada": "0",
+      "parsel": "2084",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798617190091,
       "createdAt": "2026-12-30T07:53:10.091Z",
       "completed": false,
