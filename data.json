@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798618239593,
+      "createdAt": "2026-12-30T08:10:39.593Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12741531",
+      "fenKayitNo": "3842",
+      "ilce": "TOROSLAR",
+      "mahalle": "Yalınayak",
+      "ada": "3031",
+      "parsel": "1",
+      "muhendis": "Tevfik YILDIZ",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-28",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": ""
+    },
+    {
       "id": 1798618150370,
       "createdAt": "2026-12-30T08:09:10.370Z",
       "completed": false,
