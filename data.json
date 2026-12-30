@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798637333392,
+      "createdAt": "2026-12-30T13:28:53.392Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12917082",
+      "fenKayitNo": "4399",
+      "ilce": "TOROSLAR",
+      "mahalle": "Çavuşlu",
+      "ada": "0",
+      "parsel": "3690",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798637272076,
       "createdAt": "2026-12-30T13:27:52.076Z",
       "completed": false,
