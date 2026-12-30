@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798618033961,
+      "createdAt": "2026-12-30T08:07:13.961Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12893912",
+      "fenKayitNo": "4334",
+      "ilce": "TOROSLAR",
+      "mahalle": "Arpaçsakarlar",
+      "ada": "5843",
+      "parsel": "5",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-28",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1798617993950,
       "createdAt": "2026-12-30T08:06:33.950Z",
       "completed": false,
