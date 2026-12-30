@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798619582106,
+      "createdAt": "2026-12-30T08:33:02.106Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12818731",
+      "fenKayitNo": "2619",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Kuyuluk",
+      "ada": "606",
+      "parsel": "2",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "birleştirme"
+    },
+    {
       "id": 1798619513151,
       "createdAt": "2026-12-30T08:31:53.151Z",
       "completed": false,
