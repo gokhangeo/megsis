@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798618150370,
+      "createdAt": "2026-12-30T08:09:10.370Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12868149",
+      "fenKayitNo": "4252",
+      "ilce": "TOROSLAR",
+      "mahalle": "Osmaniye",
+      "ada": "6545",
+      "parsel": "5",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-28",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798618100583,
       "createdAt": "2026-12-30T08:08:20.583Z",
       "completed": false,
