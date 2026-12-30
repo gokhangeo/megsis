@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798617889465,
+      "createdAt": "2026-12-30T08:04:49.465Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12916505",
+      "fenKayitNo": "4405",
+      "ilce": "TOROSLAR",
+      "mahalle": "Arpaçsakarlar",
+      "ada": "4035",
+      "parsel": "17",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-29",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1798617843869,
       "createdAt": "2026-12-30T08:04:03.869Z",
       "completed": false,
