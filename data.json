@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798637458871,
+      "createdAt": "2026-12-30T13:30:58.871Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12898034",
+      "fenKayitNo": "3278",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Çiftlik",
+      "ada": "5459",
+      "parsel": "8",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798637422044,
       "createdAt": "2026-12-30T13:30:22.044Z",
       "completed": false,
