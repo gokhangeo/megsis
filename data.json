@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798617935081,
+      "createdAt": "2026-12-30T08:05:35.081Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12916660",
+      "fenKayitNo": "4404",
+      "ilce": "TOROSLAR",
+      "mahalle": "Arpaçsakarlar",
+      "ada": "6583",
+      "parsel": "16",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-29",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1798617889465,
       "createdAt": "2026-12-30T08:04:49.465Z",
       "completed": false,
