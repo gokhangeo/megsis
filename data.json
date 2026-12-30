@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798617190091,
+      "createdAt": "2026-12-30T07:53:10.091Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12915821",
+      "fenKayitNo": "4402",
+      "ilce": "TOROSLAR",
+      "mahalle": "Arpaçsakarlar",
+      "ada": "5370",
+      "parsel": "11",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "parsel vasfına yönelik cins  değişikliği"
+    },
+    {
       "id": 1798617142509,
       "createdAt": "2026-12-30T07:52:22.509Z",
       "completed": false,
