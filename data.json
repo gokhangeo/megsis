@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798617599787,
+      "createdAt": "2026-12-30T07:59:59.787Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12848717",
+      "fenKayitNo": "4214",
+      "ilce": "TOROSLAR",
+      "mahalle": "Yalınayak",
+      "ada": "10580",
+      "parsel": "10",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "ayırma"
+    },
+    {
       "id": 1798617507779,
       "createdAt": "2026-12-30T07:58:27.779Z",
       "completed": false,
