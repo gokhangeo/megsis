@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798619513151,
+      "createdAt": "2026-12-30T08:31:53.151Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12933413",
+      "fenKayitNo": "2824",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Davultepe",
+      "ada": "504",
+      "parsel": "3",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1798618945250,
       "createdAt": "2026-12-30T08:22:25.250Z",
       "completed": false,
