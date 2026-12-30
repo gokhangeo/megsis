@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798619758004,
+      "createdAt": "2026-12-30T08:35:58.004Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12923948",
+      "fenKayitNo": "3282",
+      "ilce": "YENİŞEHİR",
+      "mahalle": "Çiftlik",
+      "ada": "4650",
+      "parsel": "6",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798619676416,
       "createdAt": "2026-12-30T08:34:36.416Z",
       "completed": false,
