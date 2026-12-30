@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798617760473,
+      "createdAt": "2026-12-30T08:02:40.473Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12911856",
+      "fenKayitNo": "4414",
+      "ilce": "TOROSLAR",
+      "mahalle": "Gözne",
+      "ada": "13995",
+      "parsel": "12",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Dudu POYRAZ",
+      "tescilGonderimTarihi": "2026-12-29",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "yapılı iken yapısız hale gelme"
+    },
+    {
       "id": 1798617704236,
       "createdAt": "2026-12-30T08:01:44.236Z",
       "completed": false,
