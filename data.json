@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798637154108,
+      "createdAt": "2026-12-30T13:25:54.108Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12913622",
+      "fenKayitNo": "2784",
+      "ilce": "MEZİTLİ",
+      "mahalle": "Bozön",
+      "ada": "13805",
+      "parsel": "2",
+      "muhendis": "Sariye KUŞÇU",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "parsel vasfına yönelik cins  değişikliği"
+    },
+    {
       "id": 1798637108481,
       "createdAt": "2026-12-30T13:25:08.481Z",
       "completed": false,
