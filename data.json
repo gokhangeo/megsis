@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798637049173,
+      "createdAt": "2026-12-30T13:24:09.173Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12915114",
+      "fenKayitNo": "2085",
+      "ilce": "AKDENİZ",
+      "mahalle": "Burhan",
+      "ada": "114",
+      "parsel": "1",
+      "muhendis": "Kemal KORKMAZ",
+      "tekniker": "Müjde TÜRKMEN",
+      "tescilGonderimTarihi": "2026-12-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1798620584928,
       "createdAt": "2026-12-30T08:49:44.928Z",
       "completed": false,
