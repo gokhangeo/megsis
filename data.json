@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798637370392,
+      "createdAt": "2026-12-30T13:29:30.392Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12942785",
+      "fenKayitNo": "4485",
+      "ilce": "TOROSLAR",
+      "mahalle": "Bekiralanı",
+      "ada": "0",
+      "parsel": "1681",
+      "muhendis": "H. Nilgün KIYMAÇ",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1798637333392,
       "createdAt": "2026-12-30T13:28:53.392Z",
       "completed": false,
