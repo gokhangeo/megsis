@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798617507779,
+      "createdAt": "2026-12-30T07:58:27.779Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12867064",
+      "fenKayitNo": "4258",
+      "ilce": "TOROSLAR",
+      "mahalle": "Karaisali",
+      "ada": "5573",
+      "parsel": "2",
+      "muhendis": "Hüseyin KURT",
+      "tekniker": "Ayşe PEKÇETİN",
+      "tescilGonderimTarihi": "2026-12-29",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "imar barışı"
+    },
+    {
       "id": 1798617436558,
       "createdAt": "2026-12-30T07:57:16.558Z",
       "completed": false,
