@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798637232225,
+      "createdAt": "2026-12-30T13:27:12.225Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12942015",
+      "fenKayitNo": "4488",
+      "ilce": "TOROSLAR",
+      "mahalle": "Çopurlu",
+      "ada": "12",
+      "parsel": "3",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1798637154108,
       "createdAt": "2026-12-30T13:25:54.108Z",
       "completed": false,
