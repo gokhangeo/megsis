@@ -1,6 +1,26 @@
 {
   "megsis": [
     {
+      "id": 1798619676416,
+      "createdAt": "2026-12-30T08:34:36.416Z",
+      "completed": false,
+      "isArchived": false,
+      "basvuruNo": "12938179",
+      "fenKayitNo": "2118",
+      "ilce": "AKDENİZ",
+      "mahalle": "Nacarlı",
+      "ada": "183",
+      "parsel": "1",
+      "muhendis": "Lokman ALKAN",
+      "tekniker": "Ahmet ÇELİK",
+      "tescilGonderimTarihi": "2026-12-30",
+      "tescilGelisTarihi": "",
+      "tapuIadeTarihi": "",
+      "tapuIadeNedeni": "",
+      "iadeTarihi": "",
+      "notlar": "maks"
+    },
+    {
       "id": 1798619582106,
       "createdAt": "2026-12-30T08:33:02.106Z",
       "completed": false,
