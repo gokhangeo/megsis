@@ -35615,6 +35615,23 @@
   ],
   "ebys": [
     {
+      "id": 1798704708394,
+      "createdAt": "2026-12-31T08:11:48.394Z",
+      "completed": false,
+      "isArchived": false,
+      "evrakTarihi": "2026-12-01",
+      "evrakSayisi": "1434572",
+      "konu": "mülkiyet raporu",
+      "ilce": "AKDENİZ",
+      "mahalle": "Karaduvar",
+      "ada": "5912",
+      "parsel": "4",
+      "muhendis": "Volkan İZCİ",
+      "tekniker": "Müjde TÜRKMEN",
+      "cevapTarihi": "2026-12-25",
+      "notlar": ""
+    },
+    {
       "id": 1797244059398,
       "createdAt": "2026-12-14T10:27:39.398Z",
       "completed": false,
